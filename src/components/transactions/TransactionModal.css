@@ -1,0 +1,3 @@
+/* TransactionModal specific styles — generic modal styles in index.css */
+.input-error { border-color: var(--accent-danger) !important; }
+.input-error-msg { font-size: 0.75rem; color: var(--accent-danger); }
